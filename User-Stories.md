@@ -59,3 +59,14 @@
       * So I can add descriptive details about my content
     * After posting, while on the Feed or Profile page:
         * I will be able to see my new post populate onto the page
+
+## User Profile 
+* **Profile Page**: As a logged in user, I would like an easy to find button in the navigation bar that would allow me to visit my personal page.
+  * From any page:
+    * I can click on a Profile button in the navigation to access my profile page
+      * So that I can view my posts and followers
+* **Other User Profile Page**: As a logged in user, I would be able to click on a user’s name to be able to access their profile page:
+  * While on the Feed page: 
+    * I can click on the user’s name to visit their page
+      * So that I can view more of their posts, see their followers, and follow them
+
