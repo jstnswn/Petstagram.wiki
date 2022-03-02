@@ -1,0 +1,24 @@
+# "/"
+
+- This page displays links to login, signup
+    - GET /
+
+## "/login"
+
+- This page displays the login form
+    - GET /login
+    - POST /login
+
+## "/signup"
+
+- This page displays sign up form with email, username, password, name
+    - GET /signup
+    - POST /signup
+
+
+## "/dashboard"
+
+- This displays the users main page, including all posts, followers, and followed
+    - GET /dashboard
+    
+    ##
