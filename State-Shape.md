@@ -6,7 +6,8 @@ state = {
             profileImg: '...',
         },
     },
-    posts: {
+    feed: { // filtered for only posts of users followed
+      posts: {
         postId: {
             userId: {
                 username: '...',
@@ -23,22 +24,6 @@ state = {
             }
         },
     },
-    feed: { // filtered for only posts of users followed
-        postId: {
-            userId: {
-                username: '...',
-                profileImg: '...',
-            },
-            caption: '...',
-            likers: ['userIds of likers'],
-            comments: {
-                commentId: {
-                    content: '',
-                    userId: '',
-                    createdAt: '',
-                },
-            }
-        },
     },
     profile: {
         userId: {
