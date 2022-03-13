@@ -9,7 +9,7 @@
     - GET /login
     - POST /login
 
-## "/signup"
+## "/sign-up"
 
 - This page displays sign up form with email, username, password, name
     - GET /signup
