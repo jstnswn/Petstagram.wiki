@@ -1,6 +1,6 @@
 # "/"
 
-- This page displays logged in user feed
+- For logged in users this page displays user feed, and redirects to '/login' page users who are not logged in
     - GET /
 
 ## "/login"
