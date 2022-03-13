@@ -1,6 +1,6 @@
 # "/"
 
-- This page displays links to login, signup
+- This page displays logged in user feed
     - GET /
 
 ## "/login"
@@ -16,9 +16,9 @@
     - POST /signup
 
 
-## "/dashboard"
+## "/:username"
 
 - This displays the users main page, including all posts, followers, and followed
-    - GET /dashboard
+    - GET /:username
     
     ##
