@@ -4,6 +4,11 @@ state = {
         userId: {
             username: '...',
             profileImg: '...',
+            notifications: {
+                likes: [],
+                comments: [],
+                follows: []
+            }
         },
     },
     feed: { // filtered for only posts of users followed
